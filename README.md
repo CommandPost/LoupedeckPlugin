@@ -1,8 +1,10 @@
-<a href="http://commandpost.io/" ><img src="https://commandpost.io/static/logo.png" align="right"  width="15%" height="15%" /> </a>
+# CommandPost
 
-# [CommandPost](http://commandpost.io/)
-[![Latest-Release](https://img.shields.io/github/v/release/CommandPost/CommandPost?include_prereleases)](https://github.com/CommandPost/CommandPost/releases) [![Platform](https://img.shields.io/badge/platform-MacOS-lightgrey.svg)](https://commandpost.io/#system-requirements) [![Website](https://img.shields.io/website?down_message=offline&up_message=online&url=https%3A%2F%2Fcommandpost.io)](https://commandpost.io/)
-> Workflow Enhancements for Creatives
+This repository was for **CommandPost v2** and is no longer maintained.
+
+You can learn more about **CommandPost v3** on the [CommandPost website](https://commandpost.fcp.cafe).
+
+---
 
 ## Loupedeck Plugin for CommandPost
 
@@ -17,6 +19,8 @@ You can download the latest CommandPost release [here](https://commandpost.io/#d
 This plugin is written and maintained by the CommandPost team, and will remain free and open-source.
 
 Feature requests and bug reports are very much welcome - you can [submit issues here](https://github.com/CommandPost/LoupedeckPlugin/issues).
+
+---
 
 ## Installing the Loupedeck Plugin:
 
@@ -38,6 +42,8 @@ Once installed, you can access the CommandPost actions from the CommandPost icon
 
 ![LoupedeckConfig](Documentation/Images/03-loupedeck.png)
 
+---
+
 ## CommandPost's Workflow Extension:
 
 The Loupedeck Plugin uses CommandPost's new Workflow Extension to control the timeline playhead in Final Cut Pro.
@@ -48,15 +54,21 @@ You can learn more about the Workflow Extension [here](https://help.commandpost.
 
 ![Workflow Extension](Documentation/Images/07-workflow-extension.png)
 
+---
+
 ## Known Issues:
 
 - Depending on how many effects, transitions, generators and titles you have installed on your system, the LoupedeckConfig application can be quite slow at loading the list of CommandPost actions. Searching for actions is also incredibly slow. Loupedeck is aware of this and will hopefully fix in a future update.
 - Currently changing the language via the LoupedeckConfig application menubar won't automatically update the CommandPost actions in the LoupedeckConfig interface. You'll need to restart both the Loupedeck Service & LoupedeckConfig application for user interface and actions to update. However, most actions will update on the hardware itself. Loupedeck is aware of this and will hopefully fix in a future update.
 - ~~Currently there are a bunch of parameters that have a "reset" (i.e. knob press) that doesn't do anything, and the reset commands shouldn't be appearing in the actions list. This is a bug in the Loupedeck API. Loupedeck is aware of this and will hopefully fix in a future update.~~ This has now been fixed in a Loupedeck Update.
 
+---
+
 ## Frequently Asked Questions
 
 As we get questions about the Loupedeck Plugin for CommandPost we'll try and answer them here.
+
+---
 
 ### Does the Loupedeck Plugin override CommandPost's native plugin support?
 
@@ -67,6 +79,8 @@ After enabling the Loupedeck Plugin in CommandPost, if you try and enable Louped
 ![Native Support Disabled](Documentation/Images/13-native-support-disabled.png)
 
 To re-enable native support, you'll need to disable the Loupedeck Plugin - you cannot use both at once.
+
+---
 
 ### Can the CommandPost Loupedeck Plugin actions only be used with Final Cut Pro?
 
@@ -79,6 +93,8 @@ To enable CommandPost Loupedeck Plugin actions within the LoupedeckConfig applic
 You can then tick "CommandPost" under the "Universal Plugins" list:
 
 ![Universal Plugins](Documentation/Images/12-universal-plugins.png)
+
+---
 
 ### Do I still need to use the Loupedeck4.0 Command Set?
 
@@ -97,6 +113,8 @@ When you hover your mouse over the notification, you're presented with the optio
 When you click on "Assign Shortcut" it will take you to the Final Cut Pro Command Editor, and pre-populate the shortcut you want to assign:
 
 ![Command Editor](Documentation/Images/10-command-editor.png)
+
+---
 
 ## CommandPost Favourites:
 
@@ -118,6 +136,8 @@ You can now apply "Favourite 01" to whatever knob or button you want to trigger 
 
 ![Favourites](Documentation/Images/06-loupedeck-favourites.png)
 
+---
+
 ## Loupedeck Marketplace:
 
 Currently the Loupedeck Plugin is bundled within the CommandPost Application.
@@ -127,6 +147,8 @@ As a result, the `LoupedeckPackage.yaml` file is actually stored within the main
 You can access this file [here](https://github.com/CommandPost/CommandPost/blob/issue/2973-loupedeck-plugin/src/plugins/core/loupedeckplugin/plugin/CommandPostPlugin/metadata/LoupedeckPackage.yaml) - noting that it's currently in a seperate branch, not the primary `develop` branch.
 
 You can learn more about the `LoupedeckPackage.yaml` file [here](https://github.com/Loupedeck/LoupedeckPluginSdk4/discussions/2).
+
+---
 
 ## Localisation:
 
@@ -266,6 +288,8 @@ For example:
 
 You can modify these files on GitHub [here](https://github.com/CommandPost/LoupedeckPlugin/tree/main/CommandPostPlugin/CommandPostPlugin/JSON/General).
 
+---
+
 ## What is CommandPost?
 
 CommandPost is a **free** and [open source](https://github.com/CommandPost/CommandPost/blob/develop/LICENSE.md) macOS application that bridges between control surfaces and software that doesn’t support them natively, such as Apple’s [Final Cut Pro](https://www.apple.com/final-cut-pro/) and Adobe’s [After Effects](https://www.adobe.com/products/aftereffects.html).
@@ -284,6 +308,8 @@ It runs natively on Apple Silicon and is fully compatible with [Hammerspoon](htt
 
 You can listen to Chris explain CommandPost on Final Cut Pro Radio [Episode #57](http://fcpradio.com/episode057.html) and [Episode #43](http://fcpradio.com/episodes/episode043.html).
 
+---
+
 ## CommandPost's Developer Guide:
 
 You can access the Developer Guide [here](http://dev.commandpost.io/). This includes information on Installation & Usage.
@@ -295,7 +321,8 @@ You can participate in the translation [here](https://poeditor.com/join/project/
 You can also read our Developer Code of Conduct [here](https://github.com/CommandPost/CommandPost/blob/develop/CODE_OF_CONDUCT.md). The source is released under [MIT-License](http://opensource.org/licenses/MIT).
 [![GitHub license](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/CommandPost/CommandPost/blob/develop/LICENSE.md)
 
+---
+
 ## Sponsor:
 
 To help continue CommandPost to grow, evolve, and stay completely free and open-source, we offer the ability to [sponsor CommandPost directly through GitHub](https://github.com/sponsors/commandpost).
-
